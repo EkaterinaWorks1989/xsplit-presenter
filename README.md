@@ -74,3 +74,4 @@ Export it from File > Export Scene Collection, then import the resulting file on
 Xsplit Presenter is developed by SplitmediaLabs. Xsplit and the Xsplit Presenter name are trademarks of SplitmediaLabs. Windows is a trademark of Microsoft Corporation. Feature availability and file behavior can differ between releases.
 
 <!-- m:cb24dcb098 -->
+
